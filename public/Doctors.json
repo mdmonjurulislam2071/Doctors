@@ -1,0 +1,122 @@
+[
+  {
+    "id": 1,
+    "doctorImage": "https://ibb.co.com/vx4jCM54",
+    "name": "Dr. Ayesha Rahman",
+    "education": "MBBS, FCPS (Cardiology)",
+    "speciality": "Cardiologist",
+    "experience": "8 Years",
+    "registrationNumber": "BMDC-100001",
+    "availability": "Sun–Thu, 5:00 PM – 9:00 PM"
+  },
+  {
+    "id": 2,
+    "doctorImage": "https://ibb.co.com/vx4jCM54",
+    "name": "Dr. Mahmud Hasan",
+    "education": "MBBS, MS (Orthopedic Surgery)",
+    "speciality": "Orthopedic Surgeon",
+    "experience": "10 Years",
+    "registrationNumber": "BMDC-100002",
+    "availability": "Mon–Sat, 6:00 PM – 10:00 PM"
+  },
+  {
+    "id": 3,
+    "doctorImage": "https://ibb.co.com/vx4jCM54",
+    "name": "Dr. Nusrat Jahan",
+    "education": "MBBS, FCPS (Gynecology)",
+    "speciality": "Gynecologist",
+    "experience": "6 Years",
+    "registrationNumber": "BMDC-100003",
+    "availability": "Sun–Thu, 4:00 PM – 8:00 PM"
+  },
+  {
+    "id": 4,
+    "doctorImage": "https://ibb.co.com/vx4jCM54",
+    "name": "Dr. Imran Hossain",
+    "education": "MBBS, MD (Neurology)",
+    "speciality": "Neurologist",
+    "experience": "12 Years",
+    "registrationNumber": "BMDC-100004",
+    "availability": "Tue–Sat, 5:00 PM – 9:00 PM"
+  },
+  {
+    "id": 5,
+    "doctorImage": "https://ibb.co.com/vx4jCM54",
+    "name": "Dr. Farhana Akter",
+    "education": "MBBS, FCPS (Dermatology)",
+    "speciality": "Dermatologist",
+    "experience": "7 Years",
+    "registrationNumber": "BMDC-100005",
+    "availability": "Sun–Thu, 6:00 PM – 10:00 PM"
+  },
+  {
+    "id": 6,
+    "doctorImage": "https://ibb.co.com/vx4jCM54",
+    "name": "Dr. Shafiul Islam",
+    "education": "MBBS, MD (Medicine)",
+    "speciality": "Medicine Specialist",
+    "experience": "15 Years",
+    "registrationNumber": "BMDC-100006",
+    "availability": "Everyday, 7:00 PM – 11:00 PM"
+  },
+  {
+    "id": 7,
+    "doctorImage": "https://ibb.co.com/vx4jCM54",
+    "name": "Dr. Tanzila Ahmed",
+    "education": "MBBS, FCPS (Pediatrics)",
+    "speciality": "Pediatrician",
+    "experience": "9 Years",
+    "registrationNumber": "BMDC-100007",
+    "availability": "Sun–Thu, 3:00 PM – 7:00 PM"
+  },
+  {
+    "id": 8,
+    "doctorImage": "https://ibb.co.com/vx4jCM54",
+    "name": "Dr. Rezaul Karim",
+    "education": "MBBS, MS (ENT)",
+    "speciality": "ENT Specialist",
+    "experience": "11 Years",
+    "registrationNumber": "BMDC-100008",
+    "availability": "Mon–Sat, 5:00 PM – 9:00 PM"
+  },
+  {
+    "id": 9,
+    "doctorImage": "https://ibb.co.com/vx4jCM54",
+    "name": "Dr. Sultana Parvin",
+    "education": "MBBS, FCPS (Ophthalmology)",
+    "speciality": "Eye Specialist",
+    "experience": "13 Years",
+    "registrationNumber": "BMDC-100009",
+    "availability": "Sun–Thu, 4:00 PM – 8:00 PM"
+  },
+  {
+    "id": 10,
+    "doctorImage": "https://ibb.co.com/vx4jCM54",
+    "name": "Dr. Arif Chowdhury",
+    "education": "MBBS, MD (Psychiatry)",
+    "speciality": "Psychiatrist",
+    "experience": "5 Years",
+    "registrationNumber": "BMDC-100010",
+    "availability": "Tue–Sun, 6:00 PM – 10:00 PM"
+  },
+  {
+    "id": 11,
+    "doctorImage": "https://ibb.co.com/vx4jCM54",
+    "name": "Dr. Lubna Rahman",
+    "education": "MBBS, FCPS (Radiology)",
+    "speciality": "Radiologist",
+    "experience": "14 Years",
+    "registrationNumber": "BMDC-100011",
+    "availability": "Mon–Fri, 10:00 AM – 2:00 PM"
+  },
+  {
+    "id": 12,
+    "doctorImage": "https://ibb.co.com/vx4jCM54",
+    "name": "Dr. Kamal Uddin",
+    "education": "MBBS, MS (Urology)",
+    "speciality": "Urologist",
+    "experience": "16 Years",
+    "registrationNumber": "BMDC-100012",
+    "availability": "Sun–Thu, 5:00 PM – 9:00 PM"
+  }
+]
